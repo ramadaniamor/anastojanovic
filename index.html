@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Ana Stojanović – poezija, knjige i književni susreti." name="description"/>
+  <title>
+   Ana Stojanović | Poezija
+  </title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+  
+:root {
+  --paper:#f8f5ee;
+  --ink:#332821;
+  --wine:#622e3c;
+  --gold:#a78352;
+  --muted:#776a60
+}
+* {
+  box-sizing:border-box
+}
+html {
+  scroll-behavior:smooth
+}
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Manrope,Arial,sans-serif;
+  line-height:1.7
+}
+h1,h2,h3,.logo {
+  font-family:'Cormorant Garamond',Georgia,serif;
+  line-height:1.05;
+  font-weight:600
+}
+h1 {
+  font-size:clamp(4rem,9vw,8rem);
+  margin:20px 0
+}
+h2 {
+  font-size:clamp(2.7rem,5vw,4.5rem);
+  margin:12px 0 24px
+}
+h3 {
+  font-size:2.2rem;
+  margin:10px 0
+}
+a {
+  color:inherit;
+  text-decoration:none
+}
+button,input,select,textarea {
+  font:inherit
+}
+button,.btn {
+  cursor:pointer;
+  display:inline-block;
+  border:1px solid var(--wine);
+  background:var(--wine);
+  color:white;
+  padding:14px 25px;
+  font-size:.83rem;
+  font-weight:700;
+  letter-spacing:.05em
+}
+button:hover,.btn:hover {
+  background:#813f50
+}
+.outline {
+  background:transparent;
+  color:var(--wine)
+}
+.outline:hover {
+  color:white
+}
+header {
+  position:sticky;
+  top:0;
+  z-index:5;
+  background:var(--paper);
+  border-bottom:1px solid #dfd7ca
+}
+nav {
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 5%;
+  gap:24px
+}
+.logo {
+  font-size:1.7rem;
+  white-space:nowrap;
+  color:var(--wine)
+}
+.links {
+  display:flex;
+  align-items:center;
+  gap:24px;
+  font-size:.82rem
+}
+.wrap {
+  max-width:1200px;
+  margin:auto;
+  padding:80px 5%
+}
+.hero {
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  align-items:center;
+  gap:7%;
+  min-height:650px
+}
+.eyebrow {
+  font-size:.72rem;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--wine);
+  font-weight:700
+}
+.hero p {
+  max-width:470px;
+  color:var(--muted);
+  font-size:1.1rem
+}
+.actions {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:30px
+}
+.portrait {
+  aspect-ratio:4/5;
+  background:#e6ded0;
+  position:relative;
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  border-radius:48% 48% 2px 2px
+}
+.portrait img,.photo img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  position:absolute;
+  inset:0
+}
+.placeholder {
+  padding:24px;
+  text-align:center;
+  color:var(--muted);
+  font-size:.8rem
+}
+.quote {
+  background:var(--wine);
+  color:var(--paper);
+  text-align:center;
+  padding:55px 8%;
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-size:clamp(2rem,4vw,3.3rem);
+  line-height:1.2
+}
+.sectionhead {
+  text-align:center;
+  max-width:680px;
+  margin:0 auto 48px
+}
+.books {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px
+}
+.book {
+  border:1px solid #ded4c5;
+  padding:30px;
+  display:grid;
+  grid-template-columns: .85fr 1fr;
+  gap:25px;
+  align-items:center
+}
+.cover {
+  aspect-ratio:2/3;
+  background:#663747;
+  color:#f4e8d1;
+  box-shadow:7px 9px 0 #d4c5ad;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:15px;
+  font-family:Georgia,serif;
+  overflow:hidden
+}
+.cover.second {
+  background:#b9ac8c;
+  color:#352c22
+}
+.cover img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover
+}
+.cover strong {
+  font-size:1.25rem
+}
+.cover small {
+  margin-top:18px;
+  font-size:.65rem
+}
+.book p,.bio p,.sectionhead p {
+  color:var(--muted)
+}
+.price {
+  font-weight:700;
+  color:var(--wine)
+}
+.bio {
+  display:grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap:8%;
+  align-items:center
+}
+.bio .portrait {
+  border-radius:2px;
+  aspect-ratio:4/4
+}
+.tint {
+  background:#eee7da
+}
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px
+}
+.photo {
+  aspect-ratio:4/3;
+  background:#ded5c6;
+  position:relative;
+  display:grid;
+  place-items:center;
+  overflow:hidden
+}
+figure {
+  margin:0
+}
+figcaption {
+  padding:12px 0;
+  color:var(--muted);
+  font-size:.85rem
+}
+.contact {
+  text-align:center
+}
+.contact a:not(.btn) {
+  text-decoration:underline
+}
+footer {
+  background:#30242a;
+  color:#f8f5ee;
+  text-align:center;
+  padding:35px 5%;
+  font-size:.8rem
+}
+dialog {
+  border:0;
+  background:var(--paper);
+  color:var(--ink);
+  width:min(520px,94vw);
+  max-height:90vh;
+  overflow:auto;
+  padding:30px
+}
+dialog::backdrop {
+  background:#211820aa
+}
+.formrow {
+  display:grid;
+  gap:6px;
+  margin:12px 0
+}
+input,select,textarea {
+  width:100%;
+  padding:11px;
+  border:1px solid #cfc3b1;
+  background:white;
+  color:var(--ink)
+}
+.close {
+  float:right;
+  background:transparent;
+  color:var(--wine);
+  border:0;
+  font-size:1.4rem;
+  padding:0 8px
+}
+.note {
+  font-size:.78rem;
+  color:var(--muted)
+}
+#menu {
+  display:none
+}
+@media(max-width:850px) {
+  .hero,.bio {
+  grid-template-columns:1fr;
+  gap:35px;
+  min-height:auto
+}
+.hero .portrait {
+  max-width:440px;
+  width:100%;
+  margin:auto
+}
+.books {
+  grid-template-columns:1fr
+}
+.gallery {
+  grid-template-columns:1fr 1fr
+}
+.wrap {
+  padding:55px 6%
+}
+#menu {
+  display:block;
+  padding:8px 12px
+}
+.links {
+  display:none;
+  position:absolute;
+  top:100%;
+  left:0;
+  right:0;
+  background:var(--paper);
+  padding:22px 6%;
+  flex-direction:column;
+  align-items:flex-start
+}
+.links.open {
+  display:flex
+}
+
+}
+@media(max-width:450px) {
+  .book {
+  padding:18px;
+  gap:17px;
+  grid-template-columns:1fr
+}
+.cover {
+  width:65%;
+  margin:auto
+}
+.gallery {
+  grid-template-columns:1fr
+}
+
+}
+
+</style>
+ </head>
+ <body>
+  <header>
+   <nav>
+    <a class="logo" href="#pocetna">
+     Ana Stojanović
+    </a>
+    <button aria-controls="links" aria-expanded="false" id="menu">
+     Meni
+    </button>
+    <div class="links" id="links">
+     <a href="#pocetna">
+      Početna
+     </a>
+     <a href="#knjige">
+      Knjige
+     </a>
+     <a href="#biografija">
+      O autorki
+     </a>
+     <a href="#gostovanja">
+      Gostovanja
+     </a>
+     <a href="#kontakt">
+      Kontakt
+     </a>
+     <button onclick="openOrder('Obe knjige')">
+      Kupi knjige
+     </button>
+    </div>
+   </nav>
+  </header>
+  <main>
+   <section class="wrap hero" id="pocetna">
+    <div>
+     <span class="eyebrow">
+      Autorka · Poezija · Književnost
+     </span>
+     <h1>
+      Ana
+      <br/>
+      Stojanović
+      <span style="color:var(--gold)">
+       .
+      </span>
+     </h1>
+     <p>
+      Dobro došli u svet poezije. Otkrijte knjige, upoznajte autorku i zavirite u trenutke sa književnih susreta.
+     </p>
+     <div class="actions">
+      <a class="btn" href="#knjige">
+       Otkrijte knjige
+      </a>
+      <a class="btn outline" href="#biografija">
+       O autorki
+      </a>
+     </div>
+    </div>
+    <div class="portrait">
+     <span class="placeholder">
+      Mesto za portret Ane Stojanović
+     </span>
+     <!-- <img src="images/ana.jpg" alt="Ana Stojanović"> -->
+    </div>
+   </section>
+   <div class="quote">
+    Između redova, susrećemo se.
+   </div>
+   <section class="wrap" id="knjige">
+    <div class="sectionhead">
+     <span class="eyebrow">
+      Biblioteka
+     </span>
+     <h2>
+      Moje knjige
+     </h2>
+     <p>
+      Dve knjige, dva književna sveta. Pronađite svoju sledeću knjigu.
+     </p>
+    </div>
+    <div class="books">
+     <article class="book">
+      <div class="cover">
+       <strong>
+        Naslov prve knjige
+       </strong>
+       <small>
+        ANA STOJANOVIĆ
+       </small>
+       <!-- <img src="images/knjiga-1.jpg" alt="Naslovnica prve knjige"> -->
+      </div>
+      <div>
+       <span class="eyebrow">
+        Knjiga 01
+       </span>
+       <h3>
+        Naslov prve knjige
+       </h3>
+       <p>
+        Ovde unesite opis prve knjige.
+       </p>
+       <p class="price">
+        Cena: po dogovoru
+       </p>
+       <button onclick="openOrder('Prva knjiga')">
+        Kupi knjigu
+       </button>
+      </div>
+     </article>
+     <article class="book">
+      <div class="cover second">
+       <strong>
+        Naslov druge knjige
+       </strong>
+       <small>
+        ANA STOJANOVIĆ
+       </small>
+       <!-- <img src="images/knjiga-2.jpg" alt="Naslovnica druge knjige"> -->
+      </div>
+      <div>
+       <span class="eyebrow">
+        Knjiga 02
+       </span>
+       <h3>
+        Naslov druge knjige
+       </h3>
+       <p>
+        Ovde unesite opis druge knjige.
+       </p>
+       <p class="price">
+        Cena: po dogovoru
+       </p>
+       <button onclick="openOrder('Druga knjiga')">
+        Kupi knjigu
+       </button>
+      </div>
+     </article>
+    </div>
+    <div style="text-align:center;margin-top:36px">
+     <button class="btn outline" onclick="openOrder('Obe knjige')">
+      Naruči obe knjige
+     </button>
+    </div>
+   </section>
+   <section class="tint" id="biografija">
+    <div class="wrap bio">
+     <div class="portrait">
+      <span class="placeholder">
+       Mesto za fotografiju autorke
+      </span>
+      <!-- <img src="images/biografija.jpg" alt="Portret autorke"> -->
+     </div>
+     <div>
+      <span class="eyebrow">
+       Iza stihova
+      </span>
+      <h2>
+       O autorki
+      </h2>
+      <p>
+       Ana Stojanović je pesnikinja i autorka dve knjige.
+      </p>
+      <p>
+       Ovde unesite njenu biografiju: mesto rođenja, obrazovanje, početke književnog stvaralaštva, objavljena dela, priznanja i inspiraciju za pisanje.
+      </p>
+      <a class="btn outline" href="#gostovanja">
+       Književni susreti
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="wrap" id="gostovanja">
+    <div class="sectionhead">
+     <span class="eyebrow">
+      Susreti sa čitaocima
+     </span>
+     <h2>
+      Gostovanja i promocije
+     </h2>
+     <p>
+      Trenuci sa književnih večeri, promocija i razgovora o poeziji.
+     </p>
+    </div>
+    <div class="gallery">
+     <figure>
+      <div class="photo">
+       <span class="placeholder">
+        Fotografija 1
+       </span>
+       <!-- <img src="images/gostovanje-1.jpg" alt="Opis događaja 1"> -->
+      </div>
+      <figcaption>
+       Naziv događaja · Mesto · Datum
+      </figcaption>
+     </figure>
+     <figure>
+      <div class="photo">
+       <span class="placeholder">
+        Fotografija 2
+       </span>
+       <!-- <img src="images/gostovanje-2.jpg" alt="Opis događaja 2"> -->
+      </div>
+      <figcaption>
+       Naziv događaja · Mesto · Datum
+      </figcaption>
+     </figure>
+     <figure>
+      <div class="photo">
+       <span class="placeholder">
+        Fotografija 3
+       </span>
+       <!-- <img src="images/gostovanje-3.jpg" alt="Opis događaja 3"> -->
+      </div>
+      <figcaption>
+       Naziv događaja · Mesto · Datum
+      </figcaption>
+     </figure>
+     <figure>
+      <div class="photo">
+       <span class="placeholder">
+        Fotografija 4
+       </span>
+       <!-- <img src="images/gostovanje-4.jpg" alt="Opis događaja 4"> -->
+      </div>
+      <figcaption>
+       Naziv događaja · Mesto · Datum
+      </figcaption>
+     </figure>
+     <figure>
+      <div class="photo">
+       <span class="placeholder">
+        Fotografija 5
+       </span>
+       <!-- <img src="images/gostovanje-5.jpg" alt="Opis događaja 5"> -->
+      </div>
+      <figcaption>
+       Naziv događaja · Mesto · Datum
+      </figcaption>
+     </figure>
+     <figure>
+      <div class="photo">
+       <span class="placeholder">
+        Fotografija 6
+       </span>
+       <!-- <img src="images/gostovanje-6.jpg" alt="Opis događaja 6"> -->
+      </div>
+      <figcaption>
+       Naziv događaja · Mesto · Datum
+      </figcaption>
+     </figure>
+    </div>
+   </section>
+   <section class="tint" id="kontakt">
+    <div class="wrap contact">
+     <span class="eyebrow">
+      Budimo u kontaktu
+     </span>
+     <h2>
+      Razgovarajmo o poeziji
+     </h2>
+     <p>
+      Za književne susrete, saradnju i naručivanje knjiga.
+     </p>
+     <button onclick="openOrder('Obe knjige')">
+      Naruči knjige
+     </button>
+     <p class="note">
+      Ovde dodajte zvanični imejl i linkove ka društvenim mrežama.
+     </p>
+    </div>
+   </section>
+  </main>
+  <footer>
+   ©
+   <span id="year">
+   </span>
+   Ana Stojanović · Sva prava zadržana.
+  </footer>
+  <dialog id="order">
+   <button aria-label="Zatvori" class="close" onclick="document.getElementById('order').close()">
+    ×
+   </button>
+   <h3>
+    Naručivanje knjiga
+   </h3>
+   <p>
+    Popunite podatke za upit o narudžbini.
+   </p>
+   <form id="orderForm">
+    <label class="formrow">
+     Izaberite knjigu
+     <select id="selection">
+      <option>
+       Prva knjiga
+      </option>
+      <option>
+       Druga knjiga
+      </option>
+      <option>
+       Obe knjige
+      </option>
+     </select>
+    </label>
+    <label class="formrow">
+     Ime i prezime
+     <input autocomplete="name" name="ime" required=""/>
+    </label>
+    <label class="formrow">
+     Imejl
+     <input autocomplete="email" name="email" required="" type="email"/>
+    </label>
+    <label class="formrow">
+     Broj kompleta / primeraka
+     <input min="1" name="kolicina" required="" type="number" value="1"/>
+    </label>
+    <label class="formrow">
+     Napomena
+     <textarea name="napomena" rows="3"></textarea>
+    </label>
+    <button type="submit">
+     Pripremi upit
+    </button>
+    <p class="note" id="status" role="status">
+     Plaćanje nije integrisano. Upit se šalje putem imejla nakon podešavanja adrese autorke.
+    </p>
+   </form>
+  </dialog>
+  <script>
+// Ovde upišite stvarnu adresu autorke između navodnika.
+const orderEmail = '';
+const menu=document.getElementById('menu'),links=document.getElementById('links');menu.addEventListener('click',()=>{const active=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(active));});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));document.getElementById('year').textContent=new Date().getFullYear();
+function openOrder(book){document.getElementById('selection').value=book;document.getElementById('order').showModal();}
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();if(!orderEmail){document.getElementById('status').textContent='Slanje još nije omogućeno. Potrebno je podesiti stvarnu imejl adresu autorke u fajlu script.js.';return;}const f=new FormData(e.currentTarget);const body=`Knjiga: ${document.getElementById('selection').value}\nIme: ${f.get('ime')}\nImejl: ${f.get('email')}\nKoličina: ${f.get('kolicina')}\nNapomena: ${f.get('napomena')}`;location.href='mailto:'+orderEmail+'?subject='+encodeURIComponent('Upit za naručivanje knjiga')+'&body='+encodeURIComponent(body);document.getElementById('status').textContent='Otvara se vaš program za imejl. Proverite upit i pošaljite ga.';});
+
+</script>
+ </body>
+</html>
