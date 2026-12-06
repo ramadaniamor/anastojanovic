@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164B50">
+  <title>Ana Stojanović | Književnica i pesnikinja za decu</title>
+  <meta name="description" content="Upoznajte Anu Stojanović i njene knjige za decu: Сјајне тајне i Здраво се храним и тако се браним.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:title" content="Ana Stojanović — Svet između stranica">
+  <meta property="og:description" content="Dve knjige, mnogo malih otkrića. Upoznajte autorku i njene knjige za decu.">
+  <!-- SEO: nakon objavljivanja dodajte og:url i canonical sa konačnom adresom sajta; og:image i twitter:image zamenite apsolutnom adresom naslovnice. -->
+  <meta property="og:image" content="sjajne-tajne-naslovna.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ana Stojanović — Svet između stranica">
+  <meta name="twitter:description" content="Upoznajte autorku i njene knjige za decu.">
+  <meta name="twitter:image" content="sjajne-tajne-naslovna.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23164B50'/%3E%3Cpath d='M10 18Q22 14 32 22Q42 14 54 18V45Q42 41 32 49Q22 41 10 45Z' fill='none' stroke='%23D5A754' stroke-width='2.5'/%3E%3Cpath d='M32 22V49M32 5V15M27 10H37' stroke='%23D5A754' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"#ana","name":"Ana Stojanović","jobTitle":"Nastavnik engleskog jezika i autorka","image":"ana-stojanovic.webp"},{"@type":"Book","name":"Сјајне тајне","author":{"@id":"#ana"},"image":"sjajne-tajne-naslovna.webp"},{"@type":"Book","name":"Здраво се храним и тако се браним","author":{"@id":"#ana"},"image":"druga-knjiga-naslovna.webp"}]}
+  </script>
+  <style>
+    /* 01 — PALETA, TIPOGRAFIJA I OSNOVNI RASPORED */
+    :root {
+      --petrol:#6699A6; --gold:#D5A754; --mint:#D9F1ED; --deep:#164B50;
+      --cream:#FFF8EB; --paper:#FCFAF5; --ink:#344743; --old-gold:#B98A3F;
+      --gold-ink:#79561e; --muted:#526660; --line:rgba(22,75,80,.17);
+      --serif:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --sans:'Noto Sans', system-ui, sans-serif;
+      --gutter:clamp(22px,5.5vw,88px); --max:1320px;
+      --ease:cubic-bezier(.2,.7,.2,1);
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.8 var(--sans);position:relative;isolation:isolate}
+    body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url('pozadina.webp') repeat 0 0 / 650px auto;opacity:.09}
+    img{display:block;max-width:100%;height:auto} a{color:inherit;text-decoration:none} button,input{font:inherit} button{cursor:pointer} button:disabled{cursor:default} [hidden]{display:none!important}
+    h1,h2,h3,p{margin:0} h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.03;color:var(--deep);text-wrap:balance}
+    h2{font-size:clamp(45px,5.4vw,79px);letter-spacing:-.035em} h3{font-size:clamp(36px,4.2vw,59px);letter-spacing:-.025em}
+    :focus-visible{outline:3px solid var(--old-gold);outline-offset:5px}
+    .wrap{max-width:calc(var(--max) + 2*var(--gutter));margin:auto;padding-inline:var(--gutter)}
+    .skip{position:fixed;left:12px;top:12px;transform:translateY(-150%);background:var(--deep);color:white;padding:12px 20px;z-index:100}.skip:focus{transform:none}
+    .eyebrow{display:flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);line-height:1.5}
+    .eyebrow::before{content:"";width:27px;height:1px;background:var(--old-gold);flex:none}
+    .button{display:inline-flex;justify-content:center;align-items:center;gap:15px;padding:15px 23px;min-height:52px;border:1px solid var(--deep);background:var(--deep);color:var(--cream);font:600 13px/1.45 var(--sans);transition:background .25s,color .25s,transform .25s,border-color .25s;letter-spacing:.01em;text-align:center}
+    .button:hover{background:#0d393d;transform:translateY(-2px);border-color:#0d393d}.button.outline{background:transparent;color:var(--deep)}.button.outline:hover{background:var(--deep);color:var(--cream)}
+    .button.gold{background:var(--gold);border-color:var(--gold);color:#173b39}.button.gold:hover{background:#e7bd70;border-color:#e7bd70}
+    .arrow{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .text-link{display:inline-flex;align-items:center;gap:11px;border:0;border-bottom:1px solid var(--old-gold);background:none;padding:8px 0;color:var(--deep);font-size:13px;font-weight:600;transition:gap .2s;min-height:44px}.text-link:hover{gap:17px}
+    .actions{display:flex;flex-wrap:wrap;align-items:center;gap:13px 22px}
+    .section{padding-block:clamp(76px,10vw,145px)}
+    .ornament{display:flex;align-items:center;gap:14px;color:var(--old-gold)}.ornament::before,.ornament::after{content:"";width:48px;height:1px;background:currentColor;opacity:.65}.ornament svg{width:40px;height:22px;fill:none;stroke:currentColor;stroke-width:1.1}
+    /* 02 — NAVIGACIJA */
+    .site-header{position:sticky;top:0;z-index:30;background:rgba(252,250,245,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:26px;min-height:91px;transition:min-height .25s}
+    .site-header.compact .header-inner{min-height:73px}
+    .brand{display:flex;align-items:center;gap:12px;flex:none;line-height:1.05;color:var(--deep)}
+    .brand-mark{width:38px;height:43px;fill:none;stroke:var(--old-gold);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+    .brand-name{display:block;font:600 29px/.98 var(--serif);letter-spacing:-.035em;white-space:nowrap}
+    .brand-sub{display:block;font-size:9px;letter-spacing:.15em;text-transform:uppercase;margin-top:7px;color:var(--muted)}
+    .navigation{display:flex;align-items:center;gap:clamp(15px,2.4vw,34px);font-size:13px;font-weight:500}.navigation a:not(.button){position:relative;white-space:nowrap;padding:12px 0}.navigation a:not(.button)::after{content:"";position:absolute;bottom:6px;left:0;width:100%;height:1px;background:var(--old-gold);transform:scaleX(0);transform-origin:left;transition:transform .25s}.navigation a:hover::after,.navigation a[aria-current="location"]::after{transform:scaleX(1)}
+    .navigation .button{min-height:43px;padding:11px 17px;white-space:nowrap}
+    .menu-toggle{display:none;background:none;border:1px solid var(--line);width:45px;height:45px;color:var(--deep);padding:9px;align-items:center;justify-content:center}.menu-toggle svg{width:25px;height:25px;stroke:currentColor;stroke-width:1.5;fill:none}
+    /* 03 — HERO / NASLOVNA STRANA */
+    .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+    .hero-layout{display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);gap:clamp(32px,5vw,80px);align-items:center;min-height:clamp(590px,49vw,750px);padding-block:clamp(50px,6vw,90px)}
+    .hero-copy{position:relative;z-index:2;padding-block:10px;max-width:600px}
+    .hero-copy .eyebrow{margin-bottom:28px}
+    .hero h1{font-size:clamp(72px,8.4vw,139px);line-height:.82;letter-spacing:-.06em;margin-left:-.035em;max-width:6ch;overflow-wrap:normal}
+    .hero h1 span{display:block}.hero h1 span+span{color:var(--deep);font-style:normal;margin-top:.13em}
+    .hero-byline{font:500 italic clamp(23px,2.2vw,32px)/1.2 var(--serif);color:var(--gold-ink);margin-top:23px}
+    .hero-description{max-width:42ch;margin:24px 0 30px;font-size:clamp(15px,1.2vw,17px);line-height:1.85}
+    .hero-art{position:relative;min-width:0;display:grid;place-items:center;min-height:clamp(420px,43vw,620px);padding:48px 34px 62px;isolation:isolate}
+    .hero-art::before{content:"";position:absolute;inset:0 1.5% 0 1.5%;border-radius:49% 49% 3px 3px / 39% 39% 3px 3px;background:#245b5b;z-index:-2}
+    .hero-art::after{content:"";position:absolute;inset:13px calc(1.5% + 13px);border:1px solid rgba(213,167,84,.7);border-radius:49% 49% 2px 2px / 39% 39% 2px 2px;z-index:-1;pointer-events:none}
+    .art-halo{position:absolute;inset:5% 7% 7%;background:radial-gradient(ellipse at 53% 44%,rgba(255,215,137,.19),transparent 68%);z-index:-1;pointer-events:none}
+    .art-stars{position:absolute;inset:0;width:100%;height:100%;fill:var(--gold);pointer-events:none;z-index:0}.art-stars .twinkle{animation:twinkle 5s ease-in-out infinite}.art-stars .twinkle:nth-child(2n){animation-delay:-2s}
+    @keyframes twinkle{0%,100%{opacity:.4}50%{opacity:1}}
+    .hero-art .hero-book{width:min(79%,455px);margin-top:17px;animation:float 7s ease-in-out infinite;z-index:1}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    .book-object{--cover-ratio:1/1.004;--spine:#1b5258;--depth:16px;position:relative;display:block;isolation:isolate;width:100%;aspect-ratio:var(--cover-ratio);perspective:1300px;filter:drop-shadow(13px 20px 15px rgba(12,35,33,.22))}
+    .book-object::before{content:"";position:absolute;top:4px;bottom:4px;left:99%;width:var(--depth);background:repeating-linear-gradient(0deg,#e8e1cb 0 2px,#c8c1af 2px 3px);transform:skewY(-13deg);transform-origin:left top;border-right:2px solid var(--spine);z-index:-1}
+    .book-object::after{content:"";position:absolute;left:4px;right:calc(-1 * var(--depth) + 1px);top:99%;height:9px;background:var(--spine);transform:skewX(-58deg);transform-origin:left top;z-index:-1}
+    .book-object img{width:100%;height:100%;aspect-ratio:var(--cover-ratio);object-fit:contain;border-radius:1px 2px 2px 1px;background:var(--spine);box-shadow:inset 5px 0 5px rgba(0,0,0,.18)}
+    .book-object .cover-sheen{position:absolute;inset:0;box-shadow:inset 3px 0 7px rgba(0,0,0,.24),inset 5px 0 1px rgba(255,255,255,.12);pointer-events:none}
+    .book-object.older{--cover-ratio:1132/1718;--spine:#7a8541;--depth:13px}
+    .book-object.real{aspect-ratio:auto;filter:none}.book-object.real::before,.book-object.real::after,.book-object.real .cover-sheen{display:none}.book-object.real img{height:auto;aspect-ratio:auto;background:none;box-shadow:none}
+    .hero-art-caption{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#f2dfb1;font-size:9px;text-transform:uppercase;letter-spacing:.22em}
+    .hero-bottom{display:flex;justify-content:space-between;align-items:center;gap:18px;padding-block:17px 19px;border-top:1px solid var(--line);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+    .hero-bottom span:first-child{display:flex;align-items:center;gap:9px}.diamond{width:7px;height:7px;display:inline-block;border:1px solid var(--old-gold);transform:rotate(45deg);flex:none}
+    /* 04 — KNJIGE: UREDNIČKI RASPORED */
+    .books{background:rgba(252,250,245,.73)}
+    .section-heading{display:grid;grid-template-columns:1fr minmax(220px,350px);gap:32px;align-items:end;margin-bottom:60px}.section-heading .eyebrow{margin-bottom:16px}.section-heading p{color:var(--muted);font-size:15px;max-width:36ch}
+    .book-row{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(40px,8vw,125px)}
+    .book-row + .book-row{margin-top:65px;padding-top:65px;border-top:1px solid var(--line)}
+    .book-stage{position:relative;min-height:440px;display:grid;place-items:center;isolation:isolate;background:var(--mint);padding:50px 42px 65px;overflow:hidden}
+    .book-stage::before{position:absolute;content:"";width:77%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(22,75,80,.17);z-index:-1}.book-stage::after{position:absolute;content:"";width:69%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(22,75,80,.1);z-index:-1}
+    .book-stage .book-object{width:min(79%,340px);transform:rotate(-4deg);transition:transform .6s var(--ease)}.book-stage:hover .book-object{transform:rotate(-1deg) translateY(-4px)}
+    .book-stage.old{background:#f2edda}.book-stage.old .book-object{width:min(64%,235px);transform:rotate(4deg)}.book-stage.old:hover .book-object{transform:rotate(1deg) translateY(-4px)}
+    .stage-index{position:absolute;top:19px;left:22px;color:var(--deep);font:500 23px/1 var(--serif)}.stage-label{position:absolute;bottom:17px;right:21px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+    .book-copy{max-width:490px}.book-copy .eyebrow{margin-bottom:17px}.book-copy h3{margin-bottom:13px}.book-copy .author-line{font:500 italic 23px/1.3 var(--serif);color:var(--gold-ink);margin-bottom:20px}.book-copy .description{color:var(--muted);margin-bottom:26px}.book-copy .actions{margin-top:24px}.book-copy .details{font-size:13px;line-height:1.65;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);white-space:pre-line}.book-copy .price{font-weight:600;font-size:20px;color:var(--deep);margin-top:14px}
+    .book-row.reverse .book-stage{grid-column:2;grid-row:1}.book-row.reverse .book-copy{grid-column:1;grid-row:1}
+    /* 05 — BIOGRAFIJA */
+    .about{background:rgba(217,241,237,.71);border-block:1px solid var(--line)}
+    .about-layout{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(45px,9vw,140px);align-items:center}
+    .portrait-frame{position:relative;margin:10px 18px 20px 0;max-width:430px;justify-self:center;width:100%;padding:10px;border:1px solid var(--old-gold);background:var(--paper)}
+    .portrait-frame::after{content:"";position:absolute;inset:16px -17px -17px 16px;border:1px solid rgba(185,138,63,.6);z-index:-1;pointer-events:none}.portrait-frame img{aspect-ratio:760/1028;object-fit:cover;width:100%}
+    .portrait-caption{display:flex;justify-content:space-between;gap:10px;padding:9px 2px 0;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+    .about-copy .eyebrow{margin-bottom:17px}.about-copy h2{font-size:clamp(48px,5.5vw,84px);margin-bottom:13px}.about-copy .role{font:500 italic 27px/1.2 var(--serif);color:var(--gold-ink);margin-bottom:25px}.about-copy .bio{max-width:62ch}.about-copy .bio p+p{margin-top:17px}.about-copy .ornament{margin-top:30px}.quote{margin:24px 0 0;padding:8px 0 8px 20px;border-left:1px solid var(--old-gold);font:500 italic 28px/1.25 var(--serif);color:var(--deep)}
+    /* 06 — GALERIJA (vidljiva tek kada se unesu autentične fotografije) */
+    .gallery-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:15px}.gallery-tile{grid-column:span 4;position:relative;overflow:hidden;padding:0;background:var(--mint);border:0;text-align:left;color:var(--cream);min-height:210px}.gallery-tile:nth-child(5n+1){grid-column:span 7}.gallery-tile:nth-child(5n+2){grid-column:span 5}.gallery-tile img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform .5s}.gallery-tile:hover img{transform:scale(1.04)}.gallery-tile span{position:absolute;bottom:0;left:0;right:0;padding:20px 15px 10px;background:linear-gradient(transparent,rgba(0,0,0,.7));font-size:12px}
+    /* 07 — NARUČIVANJE I PODNOŽJE */
+    .order{background:var(--deep);color:var(--cream);position:relative;overflow:hidden;isolation:isolate}.order::before{content:"";position:absolute;inset:14px;border:1px solid rgba(213,167,84,.4);pointer-events:none;z-index:-1}.order-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(35px,6vw,90px);align-items:center;padding-block:clamp(80px,9vw,125px)}
+    .order h2{color:var(--cream);margin:19px 0 23px;font-size:clamp(49px,5.5vw,83px);max-width:12ch}.order .eyebrow{color:#edc989}.order .eyebrow::before{background:var(--gold)}.order p{color:#e2e9e0;max-width:45ch;margin-bottom:25px;font-size:15px}.order .status{border-left:1px solid var(--gold);padding-left:15px;font-size:13px;color:#f4e1b7;margin-bottom:18px}.order .text-link{color:var(--cream)}
+    .order-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:340px;padding:25px 25px 32px;isolation:isolate}.order-visual::before{content:"";position:absolute;width:85%;aspect-ratio:1;max-width:400px;border:1px solid rgba(213,167,84,.35);border-radius:50%;z-index:-1}.order-visual .book-object:first-child{width:56%;transform:rotate(-8deg) translateX(8%);z-index:2}.order-visual .book-object:nth-child(2){width:35%;transform:rotate(9deg) translateX(-5%) translateY(8%);z-index:1}.order-visual .ornament{position:absolute;bottom:0;color:var(--gold)}
+    .footer{background:var(--paper);padding-block:53px 23px}.footer-main{display:grid;grid-template-columns:1.2fr .7fr .9fr;gap:35px;padding-bottom:40px}.footer .brand{margin-bottom:20px;display:inline-flex}.footer p{font-size:13px;max-width:40ch;color:var(--muted)}.footer-label{font-size:10px;text-transform:uppercase;letter-spacing:.16em;font-weight:700;color:var(--gold-ink);margin-bottom:12px}.footer-links{display:grid;gap:7px;font-size:13px;justify-items:start}.footer-links a:hover{text-decoration:underline;text-underline-offset:4px}.footer .text-link{margin-top:10px}.footer-bottom{border-top:1px solid var(--line);padding-top:19px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted)}
+    /* 08 — MODALNI PROZORI I PRISTUPAČNOST */
+    dialog{max-width:min(90vw,680px);max-height:90vh;overflow:auto;border:1px solid var(--old-gold);padding:clamp(27px,5vw,55px);background:var(--paper);color:var(--ink);box-shadow:0 25px 100px #0c292d55}dialog[open]{animation:dialog-in .24s var(--ease)}dialog::backdrop{background:rgba(10,31,32,.75)}@keyframes dialog-in{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+    .dialog-close{position:absolute;right:12px;top:12px;min-width:44px;min-height:44px;background:var(--paper);border:1px solid var(--line);color:var(--deep);font-size:25px;line-height:1}.dialog-close:hover{background:var(--mint)}dialog h2{font-size:clamp(35px,5vw,53px);margin:12px 25px 20px 0}dialog p{white-space:pre-line}.gallery-dialog{max-width:min(94vw,1000px);width:100%;padding:45px 18px 18px}.gallery-dialog img{max-height:70vh;margin:auto;object-fit:contain}.gallery-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:13px}.gallery-controls button{min-width:44px;min-height:44px;background:var(--paper);border:1px solid var(--line);color:var(--deep)}.gallery-controls p{text-align:center;font-size:13px}
+    .reveal{opacity:1;transform:none}.motion-ready .reveal.will-reveal{opacity:0;transform:translateY(18px);transition:opacity .65s var(--ease),transform .65s var(--ease)}.motion-ready .reveal.will-reveal.visible{opacity:1;transform:none}
+    /* 09 — TABLET I MOBILNI PRIKAZ */
+    @media(max-width:1050px){.navigation{gap:17px}.brand-name{font-size:25px}.brand-mark{width:31px}.navigation .button{padding-inline:12px}.hero-layout{gap:35px}.hero h1{font-size:clamp(68px,9.5vw,112px)}.book-stage{min-height:370px}.book-row{gap:48px}.hero-art{min-height:440px}.hero-art .hero-book{width:83%}}
+    @media(max-width:820px){.header-inner,.site-header.compact .header-inner{min-height:73px;flex-wrap:wrap;gap:0}.brand{padding-block:12px}.navigation{width:100%;flex-wrap:wrap;padding:0 0 15px;gap:6px 20px}.has-js .menu-toggle{display:flex}.has-js .navigation{display:none;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid var(--line);padding:9px 0 18px}.has-js .navigation.open{display:flex}.navigation a:not(.button){padding:12px 4px}.navigation a:not(.button)::after{width:30px;left:4px}.navigation .button{margin-top:8px;align-self:stretch}.hero-layout{grid-template-columns:1fr 1fr;gap:25px;min-height:auto;padding-block:55px}.hero h1{font-size:clamp(60px,10vw,82px)}.hero-art{min-height:350px;padding:35px 17px 45px}.hero-art .hero-book{width:83%}.hero-description{margin:20px 0 23px}.hero .actions{gap:8px 13px}.hero .button{padding-inline:15px}.section-heading{margin-bottom:36px}.book-row,.about-layout{gap:35px}.book-stage{min-height:310px;padding:36px 22px 46px}.book-row + .book-row{margin-top:45px;padding-top:45px}.order-layout{gap:20px}.order-visual{min-height:260px;padding-inline:12px}.footer-main{grid-template-columns:1fr 1fr}.footer-main>div:first-child{grid-column:1/-1}}
+    @media(max-width:620px){html{scroll-padding-top:84px}.hero-layout{grid-template-columns:1fr;gap:28px;padding-top:43px;padding-bottom:30px}.hero-copy{padding:0}.hero-copy .eyebrow{margin-bottom:22px}.hero h1{font-size:clamp(76px,17vw,110px);max-width:none}.hero h1 span{display:inline}.hero h1 span+span{display:block;margin-top:.08em}.hero-byline{margin-top:19px}.hero-description{max-width:38ch;margin-block:18px 24px}.hero-art{min-height:0;aspect-ratio:1.04;padding:28px 22px 45px}.hero-art::before{inset:0 1%}.hero-art::after{inset:10px calc(1% + 10px)}.hero-art .hero-book{width:76%;margin-top:5px;--depth:12px}.hero-art-caption{bottom:16px;font-size:8px}.hero-bottom{font-size:8px;letter-spacing:.09em;gap:8px;line-height:1.5}.hero-bottom span:last-child{text-align:right}.section{padding-block:72px}.section-heading{grid-template-columns:1fr;gap:13px;margin-bottom:30px}.section-heading p{font-size:14px}.book-row,.about-layout,.order-layout{grid-template-columns:1fr;gap:29px}.book-row.reverse .book-stage,.book-row.reverse .book-copy{grid-column:auto;grid-row:auto}.book-stage{min-height:0;aspect-ratio:1.14;padding:36px 22px 40px}.book-stage .book-object{width:66%;max-width:290px}.book-stage.old .book-object{width:49%;max-width:200px}.book-row+.book-row{padding-top:37px;margin-top:37px}.book-copy h3{font-size:clamp(37px,8vw,54px)}.book-copy .description{margin-bottom:16px}.book-copy .actions{margin-top:18px}.portrait-frame{max-width:330px;width:calc(100% - 18px);margin:0 18px 20px 0}.about-copy .role{font-size:24px}.about-copy .bio{font-size:15px}.order-layout{padding:65px calc(var(--gutter) + 3px) 55px;gap:13px}.order h2{max-width:13ch}.order-visual{min-height:0;aspect-ratio:1.3;max-width:450px;width:100%;margin:auto}.order-visual::before{width:73%}.order-visual .book-object:first-child{width:52%}.order-visual .book-object:nth-child(2){width:32%}.gallery-tile,.gallery-tile:nth-child(n){grid-column:span 6;min-height:0}.gallery-tile:nth-child(3n+1){grid-column:span 12}.footer{padding-top:40px}.footer-main{gap:25px;padding-bottom:28px}.footer-bottom{align-items:flex-start;flex-direction:column}.button{min-height:49px;font-size:12px;padding-inline:17px}.text-link{font-size:12px}}
+    @media(max-width:360px){.brand-name{font-size:23px}.brand-sub{font-size:8px}.hero h1{font-size:70px}.hero .actions{gap:8px}.hero .button{padding-inline:11px}.hero-art-caption{letter-spacing:.12em}.footer-main{grid-template-columns:1fr}.footer-main>div:first-child{grid-column:auto}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.motion-ready .reveal.will-reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <!-- Simboli su ugrađeni u HTML; nema dodatnih biblioteka. -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-brand" viewBox="0 0 42 46"><path d="M3 15q10-4 18 3 8-7 18-3v24q-10-4-18 3-8-7-18-3zM21 18v24M21 3v9M17 7.5h8M6 21q7-2 12 2M6 27q7-2 12 2M24 23q5-4 12-2M24 29q5-4 12-2"/></symbol>
+    <symbol id="i-ornament" viewBox="0 0 44 24"><path d="M22 12c-5-11-12-10-10-4 1 4 10 4 10 4s-9 0-10 4c-2 6 5 7 10-4 5-11 12-10 10-4-1 4-10 4-10 4s9 0 10 4c2 6-5 7-10-4zM4 12h7m22 0h7M22 0v4m0 16v4"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Preskoči na sadržaj</a>
+  <header class="site-header" id="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#pocetna" aria-label="Ana Stojanović — početna">
+        <svg class="brand-mark" aria-hidden="true"><use href="#i-brand"/></svg><span><span class="brand-name">Ana Stojanović</span><span class="brand-sub">Književnica i pesnikinja</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Otvori meni" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <nav class="navigation" id="navigation" aria-label="Glavna navigacija">
+        <a href="#pocetna">Početna</a><a href="#o-autorki">O autorki</a><a href="#knjige">Knjige</a><a href="#galerija" data-gallery-nav hidden>Galerija</a><a href="#kontakt">Kontakt</a>
+        <a class="button" href="#narucivanje" data-order="all">Naruči knjige <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="pocetna" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Nova knjiga · Ana Stojanović</p>
+          <h1 id="hero-title" lang="sr-Cyrl"><span>Сјајне</span> <span>тајне</span></h1>
+          <p class="hero-byline">Za male čitaoce i velika čuda.</p>
+          <!-- PROMOTIVNI TEKST HERO SEKCIJE: izmenite po želji. Nije citat autorke. -->
+          <p class="hero-description">Svet je pun malih tajni koje čekaju da ih otkrijemo. Otvorimo knjigu, prepustimo se mašti i sačuvajmo onu posebnu iskru koju nosimo iz detinjstva.</p>
+          <div class="actions"><a class="button" href="#narucivanje" data-order="sjajne">Naruči knjigu <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="text-link" href="#knjige">Otkrij više <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        </div>
+        <div class="hero-art">
+          <div class="art-halo" aria-hidden="true"></div>
+          <svg class="art-stars" viewBox="0 0 600 590" preserveAspectRatio="none" aria-hidden="true">
+            <g class="twinkle"><path d="M91 177l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/><circle cx="124" cy="114" r="2"/><circle cx="52" cy="330" r="2"/></g><g class="twinkle"><path d="M498 137l2.5 9.5 9.5 2.5-9.5 2.5-2.5 9.5-2.5-9.5-9.5-2.5 9.5-2.5z"/><circle cx="535" cy="255" r="2.2"/><circle cx="438" cy="73" r="2"/></g><g class="twinkle"><path d="M78 421l1.6 6.4 6.4 1.6-6.4 1.6-1.6 6.4-1.6-6.4-6.4-1.6 6.4-1.6z"/><circle cx="142" cy="502" r="2"/><circle cx="508" cy="485" r="2"/></g><g opacity=".65"><circle cx="300" cy="47" r="2.5"/><circle cx="178" cy="72" r="1.5"/><circle cx="547" cy="369" r="1.5"/><circle cx="57" cy="265" r="1.5"/><circle cx="400" cy="521" r="1.5"/></g>
+          </svg>
+          <div class="book-object hero-book" data-book-image="sjajne"><img src="sjajne-tajne-naslovna.webp" alt="Naslovnica knjige Сјајне тајне: čarobna šuma, deca, sove i zlatni okvir" width="1720" height="1726" fetchpriority="high"><span class="cover-sheen" aria-hidden="true"></span></div>
+          <p class="hero-art-caption">Svet između stranica</p>
+        </div>
+      </div>
+      <div class="wrap"><div class="hero-bottom"><span><i class="diamond" aria-hidden="true"></i> Književnost za detinjstvo</span><span>Mašta · Nežnost · Radoznalost</span></div></div>
+    </section>
+
+    <section id="knjige" class="section books" aria-labelledby="books-title">
+      <div class="wrap">
+        <div class="section-heading reveal"><div><p class="eyebrow">Biblioteka Ane Stojanović</p><h2 id="books-title">Svet između stranica.</h2></div><p>Dve knjige, mnogo malih otkrića. Pronađite mesto za priče i stihove u svakodnevici svojih najmlađih.</p></div>
+        <article class="book-row reveal" aria-labelledby="book-one-title">
+          <div class="book-stage"><span class="stage-index" aria-hidden="true">01 /</span><div class="book-object" data-book-image="sjajne"><img src="sjajne-tajne-naslovna.webp" alt="Originalna naslovnica knjige Сјајне тајне" width="1720" height="1726" loading="lazy"><span class="cover-sheen" aria-hidden="true"></span></div><span class="stage-label">Novo izdanje</span></div>
+          <div class="book-copy"><p class="eyebrow">Nova knjiga</p><h3 id="book-one-title" lang="sr-Cyrl">Сјајне тајне</h3><p class="author-line">Ana Stojanović</p>
+            <!-- OPISE, CENE I DODATNE INFORMACIJE uredite ovde ili u konfiguraciji na dnu fajla. Ovo je promotivni tekst, ne izmišljeni sinopsis. -->
+            <p class="description" data-description="sjajne">Poziv malim i velikim čitaocima da zastanu, zagledaju se u svet oko sebe i otkriju koliko čudesno može biti ono što nam je naizgled obično.</p>
+            <p class="details" data-details="sjajne" hidden></p><p class="price" data-price="sjajne" hidden></p>
+            <div class="actions"><a class="button" href="#narucivanje" data-order="sjajne">Naruči knjigu <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><button class="text-link" type="button" data-more="sjajne" hidden>Saznaj više <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+          </div>
+        </article>
+        <article class="book-row reverse reveal" aria-labelledby="book-two-title">
+          <div class="book-stage old"><span class="stage-index" aria-hidden="true">02 /</span><div class="book-object older" data-book-image="zdravo"><img src="druga-knjiga-naslovna.webp" alt="Originalna naslovnica knjige Здраво се храним и тако се браним" width="1132" height="1718" loading="lazy"><span class="cover-sheen" aria-hidden="true"></span></div><span class="stage-label">Prva knjiga</span></div>
+          <div class="book-copy"><p class="eyebrow">Iz autorkine biblioteke</p><h3 id="book-two-title" lang="sr-Cyrl">Здраво се храним<br>и тако се браним</h3><p class="author-line">Ana Stojanović</p>
+            <p class="description" data-description="zdravo">Lep povod za razgovor sa decom o zdravoj ishrani, dobrim navikama i brizi o sebi — temama koje su važne tokom odrastanja.</p>
+            <p class="details" data-details="zdravo" hidden></p><p class="price" data-price="zdravo" hidden></p>
+            <div class="actions"><a class="button" href="#narucivanje" data-order="zdravo">Naruči knjigu <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><button class="text-link" type="button" data-more="zdravo" hidden>Saznaj više <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="o-autorki" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <figure class="portrait-frame reveal"><img src="ana-stojanovic.webp" alt="Portret autorke Ane Stojanović" width="760" height="1028" loading="lazy"><figcaption class="portrait-caption"><span>Ana Stojanović</span><span>Autorka</span></figcaption></figure>
+        <div class="about-copy reveal"><p class="eyebrow">O autorki</p><h2 id="about-title">Ana Stojanović</h2><p class="role">Književnica i pesnikinja</p>
+          <!-- BIOGRAFIJA: dostavljeni originalni tekst. -->
+          <div class="bio"><p>Ana Stojanović nastavnik je engleskog jezika i majka dva dečaka. Najveću inspiraciju za pisanje pronalazi upravo u deci – u svojoj porodici i među učenicima sa kojima više od dvadeset godina deli radost učenja i odrastanja.</p><p>Veruje da svako dete nosi u sebi posebnu iskru i da lepom rečju, osmehom i dobrim primerom možemo pomoći da ona zablista. Zato kroz svoje pesme nastoji da mališanima približi važne životne vrednosti, probudi njihovu maštu i radoznalost i podari im trenutke smeha, nežnosti i radosti.</p></div>
+          <!-- CITAT: unos isključivo autentičnog citata kroz konfiguraciju. -->
+          <blockquote class="quote" id="author-quote" hidden></blockquote>
+          <div class="ornament" aria-hidden="true"><svg><use href="#i-ornament"/></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIJA: automatski se prikazuje samo kada se učita bar jedna stvarna fotografija iz CONFIG.gallery. -->
+    <section class="section" id="galerija" aria-labelledby="gallery-title" hidden><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Susreti i uspomene</p><h2 id="gallery-title">Trenuci za pamćenje.</h2></div><p>Književne večeri, promocije i susreti sa čitaocima.</p></div><div class="gallery-grid" id="gallery-grid"></div></div></section>
+
+    <section class="order" id="narucivanje" aria-labelledby="order-title">
+      <div class="wrap order-layout"><div class="reveal"><p class="eyebrow">Za vašu kućnu biblioteku</p><h2 id="order-title">Poklonite jedan novi svet.</h2><p>Za zajedničko čitanje, male svakodnevne radosti i uspomene koje ostaju dugo nakon što se knjiga zatvori.</p>
+        <!-- NARUČIVANJE: linkove unesite samo u CONFIG.forms na dnu. Bez linka nema lažnog obrasca. -->
+        <p class="status" id="order-status">Obrazac za naručivanje trenutno nije dostupan.</p>
+        <div class="actions" id="order-actions"><a class="button gold" id="final-order" data-order="all" href="#narucivanje" hidden>Naruči knjige <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="button gold" id="final-sjajne" data-order="sjajne" href="#narucivanje" hidden>Naruči Сјајне тајне <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="button gold" id="final-zdravo" data-order="zdravo" href="#narucivanje" hidden>Naruči prvu knjigu <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="text-link" id="order-fallback" href="#knjige">Pogledaj knjige <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      </div><div class="order-visual reveal"><div class="book-object" data-book-image="sjajne"><img src="sjajne-tajne-naslovna.webp" alt="Сјајне тајне" width="1720" height="1726" loading="lazy"><span class="cover-sheen" aria-hidden="true"></span></div><div class="book-object older" data-book-image="zdravo"><img src="druga-knjiga-naslovna.webp" alt="Здраво се храним и тако се браним" width="1132" height="1718" loading="lazy"><span class="cover-sheen" aria-hidden="true"></span></div><div class="ornament" aria-hidden="true"><svg><use href="#i-ornament"/></svg></div></div></div>
+    </section>
+  </main>
+  <footer class="footer" id="kontakt"><div class="wrap">
+    <div class="footer-main"><div><a class="brand" href="#pocetna"><svg class="brand-mark" aria-hidden="true"><use href="#i-brand"/></svg><span><span class="brand-name">Ana Stojanović</span><span class="brand-sub">Književnica i pesnikinja</span></span></a><p>Književni svet posvećen deci, mašti i radosti odrastanja.</p></div>
+      <div><p class="footer-label">Istražite</p><nav class="footer-links" aria-label="Navigacija u podnožju"><a href="#pocetna">Početna</a><a href="#o-autorki">O autorki</a><a href="#knjige">Knjige</a><a href="#galerija" data-gallery-nav hidden>Galerija</a></nav></div>
+      <div><p class="footer-label">Kontakt i naručivanje</p><p id="contact-note">Informacije o naručivanju nalaze se na stranici.</p><div class="footer-links" id="contact-links"></div><a class="text-link" href="#narucivanje" data-order="all">Naruči knjige <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    </div><div class="footer-bottom"><span>© <span id="year">2026</span> Ana Stojanović. Sva prava zadržana.</span><span>Sa ljubavlju prema pisanoj reči.</span></div>
+  </div></footer>
+
+  <dialog id="book-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" data-close aria-label="Zatvori opis">×</button><p class="eyebrow">O knjizi</p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="actions" style="margin-top:24px"><a class="button" href="#narucivanje" id="dialog-order">Naruči knjigu <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></dialog>
+  <dialog class="gallery-dialog" id="gallery-dialog" aria-label="Uvećani prikaz fotografije"><button class="dialog-close" type="button" data-close aria-label="Zatvori fotografiju">×</button><img id="gallery-large" alt=""><div class="gallery-controls"><button type="button" id="gallery-prev" aria-label="Prethodna fotografija">←</button><p id="gallery-caption" aria-live="polite"></p><button type="button" id="gallery-next" aria-label="Sledeća fotografija">→</button></div></dialog>
+
+  <script>
+    'use strict';
+    /* =====================================================================
+       MESTO ZA UREĐIVANJE LINKOVA, CENA I DODATNOG SADRŽAJA
+       U prazna polja između navodnika unesite stvarne podatke.
+       Za jedan zajednički Google Forms link popunite samo forms.all.
+       Za pojedinačne linkove popunite forms.sjajne i/ili forms.zdravo.
+       Prazna polja ne prikazuju se na sajtu. Nema izmišljenih podataka.
+       ===================================================================== */
+    const CONFIG = {
+      forms: {
+        all: '',       // npr. https://forms.gle/VAŠ_STVARNI_LINK
+        sjajne: '',   // zaseban ili unapred popunjen link za Сјајне тајне
+        zdravo: ''    // zaseban ili unapred popunjen link za prvu knjigu
+      },
+      books: {
+        sjajne: {
+          title: 'Сјајне тајне',
+          description: '', // zvanični kratak opis (prazno = postojeći promotivni tekst)
+          longDescription: '', // zvanični duži opis; uključuje dugme Saznaj više
+          details: '', // npr. izdavač, broj strana, godina (samo provereno)
+          price: '', // npr. '1.000 RSD' ako je cena potvrđena
+          mockup: '' // 'sjajne-tajne-mockup.webp' kada je slika dostupna
+        },
+        zdravo: {
+          title: 'Здраво се храним и тако се браним',
+          description: '', longDescription: '', details: '', price: '',
+          mockup: '' // 'druga-knjiga-mockup.webp'
+        }
+      },
+      authorQuote: '',
+      contact: { email: '', instagram: '', facebook: '' },
+      gallery: [
+        // { src: 'galerija-01.webp', alt: 'Opis stvarne fotografije', caption: 'Naziv događaja' },
+        // { src: 'galerija-02.webp', alt: 'Opis stvarne fotografije', caption: 'Naziv događaja' }
+      ]
+    };
+    const $ = (selector, root = document) => root.querySelector(selector);
+    const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+    const validUrl = value => { try { const url = new URL(value); return url.protocol === 'https:' ? url.href : ''; } catch { return ''; } };
+    const validForm = value => { const url = validUrl(value); if (!url) return ''; const parsed = new URL(url); return (parsed.hostname === 'forms.gle' || (parsed.hostname === 'docs.google.com' && parsed.pathname.startsWith('/forms/'))) ? url : ''; };
+    const orderUrl = key => validForm(CONFIG.forms[key]) || validForm(CONFIG.forms.all);
+    function setOrder(link, key) {
+      const url = orderUrl(key);
+      link.href = url || '#narucivanje';
+      if (url) { link.target = '_blank'; link.rel = 'noopener noreferrer'; link.setAttribute('aria-label', link.textContent.trim() + ' (otvara Google Forms u novom tabu)'); }
+      else { link.removeAttribute('target'); link.removeAttribute('rel'); link.removeAttribute('aria-label'); }
+    }
+    $$('[data-order]').forEach(link => setOrder(link, link.dataset.order));
+    const common = orderUrl('all'), one = orderUrl('sjajne'), two = orderUrl('zdravo');
+    if (common || one || two) {
+      $('#order-status').textContent = 'Naručivanje se obavlja putem Google Forms obrasca, koji se otvara u novom tabu.';
+      $('#final-order').hidden = !common;
+      $('#final-sjajne').hidden = !one || one === common;
+      $('#final-zdravo').hidden = !two || two === common;
+      if (!common && (!one || !two)) $('#order-status').textContent += ' Obrazac za ' + (!one ? 'knjigu Сјајне тајне' : 'knjigu Здраво се храним и тако се браним') + ' još nije dostupan.';
+      $('#order-fallback').hidden = true;
+    }
+    // Unos opcionih opisa i cena, bez umetanja neproverenog HTML-a.
+    Object.entries(CONFIG.books).forEach(([key, book]) => {
+      ['description','details','price'].forEach(field => { const element = $(`[data-${field}="${key}"]`); if (element && book[field]) { element.textContent = book[field]; element.hidden = false; } });
+      const more = $(`[data-more="${key}"]`); if (more && book.longDescription) more.hidden = false;
+      // Koristi stvarni mockup samo ako se slika uspešno učita. Inače ostaje originalna naslovnica.
+      if (book.mockup) { const preview = new Image(); preview.onload = () => { $$(`[data-book-image="${key}"]`).forEach(node => { const img = $('img',node); img.src = book.mockup; img.width = preview.naturalWidth; img.height = preview.naturalHeight; node.classList.add('real'); }); }; preview.src = book.mockup; }
+    });
+    if (CONFIG.authorQuote) { $('#author-quote').textContent = CONFIG.authorQuote; $('#author-quote').hidden = false; }
+    const contactLinks = $('#contact-links');
+    function contactLink(text, href, external) { const a = document.createElement('a'); a.textContent = text; a.href = href; if (external) { a.target = '_blank'; a.rel = 'noopener noreferrer'; } contactLinks.append(a); }
+    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(CONFIG.contact.email)) contactLink(CONFIG.contact.email, 'mailto:' + CONFIG.contact.email, false);
+    [['instagram','Instagram'],['facebook','Facebook']].forEach(([key,label]) => { const url = validUrl(CONFIG.contact[key]); if (url) contactLink(label,url,true); });
+    if (contactLinks.children.length) $('#contact-note').hidden = true;
+    $('#year').textContent = new Date().getFullYear();
+    // Mobilni meni: klik, Escape, klik izvan i povratak na desktop.
+    const toggle = $('.menu-toggle'), nav = $('#navigation'), header = $('#header');
+    function menu(open) { nav.classList.toggle('open',open); toggle.setAttribute('aria-expanded',String(open)); toggle.setAttribute('aria-label',open?'Zatvori meni':'Otvori meni'); $('path',toggle).setAttribute('d',open?'M5 5l14 14M19 5 5 19':'M3 6h18M3 12h18M3 18h18'); }
+    toggle.addEventListener('click',() => menu(!nav.classList.contains('open')));
+    nav.addEventListener('click',e => { if (e.target.closest('a')) menu(false); });
+    document.addEventListener('click',e => { if (!header.contains(e.target)) menu(false); });
+    document.addEventListener('keydown',e => { if(e.key==='Escape'&&nav.classList.contains('open')) {menu(false);toggle.focus();} });
+    const desktop = matchMedia('(min-width: 821px)'); desktop.addEventListener?.('change',e => {if(e.matches)menu(false);});
+    document.documentElement.classList.add('has-js');
+    const compact = () => header.classList.toggle('compact',scrollY>45); compact(); addEventListener('scroll',compact,{passive:true});
+    // Modalni prozori: nativni dialog obezbeđuje fokus i Escape.
+    const bookDialog = $('#book-dialog'), galleryDialog = $('#gallery-dialog');
+    let previousFocus = null;
+    function showDialog(dialog) { previousFocus = document.activeElement; dialog.showModal(); document.body.style.overflow = 'hidden'; }
+    [bookDialog,galleryDialog].forEach(dialog => { $('[data-close]',dialog).addEventListener('click',() => dialog.close()); dialog.addEventListener('click',e => { if (e.target === dialog) { const r=dialog.getBoundingClientRect(); if (e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) dialog.close(); } }); dialog.addEventListener('close',() => { document.body.style.overflow=''; previousFocus?.focus(); previousFocus=null; }); });
+    $$('[data-more]').forEach(button => button.addEventListener('click',() => { const key=button.dataset.more,book=CONFIG.books[key]; $('#dialog-title').textContent=book.title; $('#dialog-title').lang='sr-Cyrl'; $('#dialog-description').textContent=book.longDescription; setOrder($('#dialog-order'),key); showDialog(bookDialog); }));
+    $('#dialog-order').addEventListener('click',() => bookDialog.close());
+    // Galerija. Neispravne putanje se preskaču, sekcija ostaje skrivena ako nema slika.
+    const photos=[]; let current=0;
+    function displayPhoto(index){ if(!photos.length)return; current=(index+photos.length)%photos.length; const photo=photos[current]; $('#gallery-large').src=photo.src; $('#gallery-large').alt=photo.alt||photo.caption||'Fotografija iz galerije'; $('#gallery-caption').textContent=(photo.caption||photo.alt||'')+' · '+(current+1)+' / '+photos.length; $('#gallery-prev').disabled=photos.length<2; $('#gallery-next').disabled=photos.length<2; }
+    function addGallery(photo){const button=document.createElement('button');button.type='button';button.className='gallery-tile';const img=new Image();img.loading='lazy';img.alt=photo.alt||photo.caption||'Fotografija iz galerije';img.src=photo.src;button.append(img);if(photo.caption){const caption=document.createElement('span');caption.textContent=photo.caption;button.append(caption);}button.addEventListener('click',()=>{displayPhoto(photos.indexOf(photo));showDialog(galleryDialog);});$('#gallery-grid').append(button);}
+    Promise.all(CONFIG.gallery.filter(p=>p.src).map(photo=>new Promise(resolve=>{const img=new Image();img.onload=()=>resolve(photo);img.onerror=()=>resolve(null);img.src=photo.src;}))).then(results=>{results.filter(Boolean).forEach(photo=>{photos.push(photo);addGallery(photo);});if(photos.length){$('#galerija').hidden=false;$$('[data-gallery-nav]').forEach(link=>link.hidden=false);}});
+    $('#gallery-prev').addEventListener('click',()=>displayPhoto(current-1));$('#gallery-next').addEventListener('click',()=>displayPhoto(current+1));galleryDialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();displayPhoto(current-1);}if(e.key==='ArrowRight'){e.preventDefault();displayPhoto(current+1);}});
+    // Sadržaj je vidljiv bez JS-a; animacije se uključuju tek kada je observer dostupan.
+    if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}});},{threshold:.08});$$('.reveal').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('will-reveal');observer.observe(el);}});document.documentElement.classList.add('motion-ready');}
+  </script>
+</body>
+</html>
